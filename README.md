@@ -1,2 +1,28 @@
-# Sudoku-Solver-using-Genetic-Algorithm-and-CSP
-Developed a Sudoku Solver in Python using Genetic Algorithms and Constraint Satisfaction Problem (CSP) techniques. Implemented evolutionary operators (selection, crossover, mutation) and CSP optimization methods including Backtracking, MRV, LCV, and Forward Checking. Built a Pygame-based interface for real-time visualization.
+
+✔ Sudoku Solver using Genetic Algorithm
+
+✔ Sudoku Solver using CSP
+
+✔ Population Initialization
+
+✔ Fitness-Based Evaluation
+
+✔ Selection Strategy
+
+✔ Single-Point Crossover
+
+✔ Mutation Operator
+
+✔ Backtracking Search
+
+✔ Minimum Remaining Values (MRV)
+
+✔ Least Constraining Value (LCV)
+
+✔ Forward Checking
+
+✔ Constraint Propagation
+
+✔ Real-Time Visualization with Pygame
+
+✔ Sudoku Constraint Validation
